@@ -1,1 +1,1 @@
-![[https://github.com/grantc00/welp-project/blob/main/Database%20schema.png]]
+[[https://github.com/grantc00/welp-project/blob/main/Database%20schema.png]]
