@@ -40,4 +40,4 @@
 * businessId references business table
 
 
-![](https://dbdiagram.io/d/613f84e3825b5b0146000e20)
+(https://dbdiagram.io/d/613f84e3825b5b0146000e20)
