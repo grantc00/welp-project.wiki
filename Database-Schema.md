@@ -40,4 +40,4 @@
 * businessId references business table
 
 
-<iframe width="560" height="315" src='https://dbdiagram.io/embed/613f84e3825b5b0146000e20'> </iframe>
+![](https://dbdiagram.io/d/613f84e3825b5b0146000e20)
